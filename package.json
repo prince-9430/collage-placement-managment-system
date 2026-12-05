@@ -1,0 +1,18 @@
+{
+  "name": "apexpulse-stock-forex-identifier",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "High-Probability 1:7 Risk-to-Reward Forex & Stock Market Identifier and Signal Scanner with Desktop Alerts",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}
